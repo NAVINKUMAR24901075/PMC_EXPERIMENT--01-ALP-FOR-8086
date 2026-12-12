@@ -1,7 +1,12 @@
-# EXPERIMENT--01-ALP-FOR-8086
-## Name : NAVINKUMAR.S
-## Roll no : 212224110041
-## Date of experiment : 04-12-2026
+# EXPERIMENT--01-ALP-FOR FUNDAMENTAL ARITHMETIC AND LOGICAL OPERATIONS-8086
+
+### Name : NAVINKUMAR.S
+### Reg no : 212224110041
+### Date of experiment : 
+
+
+
+
 
 ## Aim: To Write and execute ALP on fundamental arithmetic and logical operations
 ## Components required: 8086  emulator 
@@ -13,8 +18,7 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 1.	Download and install emu8086 (www.emu8086.com) It is usually installed in C:\EMU8086 subfolder in the “Windows” directory
 2.	  Run  emu8086 icon (on the desktop or in the c:\EMU8086 folder of window) It has green color 
  
- 
-3.		write the code for the appropriate program for ADDITION,SUBTRACTION, MULTIPLICATION,  DIVISION operations 
+3.	write the code for the appropriate program for ADDITION,SUBTRACTION, MULTIPLICATION,  DIVISION operations 
 
 4.	 Compile the program and check for the errors 
 5.	Run (once there is no syntax error) 
@@ -72,120 +76,61 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 
 ## Programs for arithmetic  operations
-
-## Addition  of 8 bit ALP 
 ```
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-ADD ax,bx
-MOV [1200H],ax
-HLT
-```
-## Output  
- <img width="627" height="449" alt="Screenshot 2026-07-23 084258" src="https://github.com/user-attachments/assets/2deea019-cb4f-4158-bcec-ce7a4a175b9c" />
-
-
-## Subtraction   of 8 bit numbers  ALP 
-```
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-SUB ax,bx
-MOV [1200H],ax
-HLT
-```
-## Output  
-<img width="629" height="449" alt="Screenshot 2026-07-23 085205" src="https://github.com/user-attachments/assets/eb9fc5b4-761a-4834-adf4-ed367230daa9" />
-
-
-## Multiplication alp 
-```
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-MUL bx
-MOV [1200H],ax
-HLT
-```
- ## Output  
-<img width="631" height="448" alt="Screenshot 2026-07-23 090118" src="https://github.com/user-attachments/assets/f959d7c6-78b1-4ad7-b8e1-8cc57e22bd4b" />
-
-
-## Division alp 
-```
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-DIV bx
-MOV [1200H],ax
-HLT
-```
-## Output  
-<img width="630" height="446" alt="Screenshot 2026-07-23 090027" src="https://github.com/user-attachments/assets/5dbe78c1-4b0c-43c5-a7a2-b30c2be06be6" />
-
-
-## And of 8 bit numbers ALP
-```assembly
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-AND ax,bx
-MOV [1200H],ax
-HLT
-```
-## Output
-<img width="632" height="446" alt="Screenshot 2026-07-23 085312" src="https://github.com/user-attachments/assets/946965d3-ab52-46ee-979b-776fc97e365c" />
-
-
-
-## OR of 8 bit numbers ALP
-```assembly
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-OR ax,bx
-MOV [1200H],ax
-HLT
-```
-## Output
-<img width="627" height="449" alt="Screenshot 2026-07-23 084258" src="https://github.com/user-attachments/assets/7a51a6be-63a4-40ec-97bf-80e4ce1345a3" />
-
-
-
-## NOT of 8 bit number ALP
-```assembly
-ORG 100H
-Mov ax,[1100H]
-NOT ax
-MOV [1200H],ax
-HLT
-```
-## Output
-<img width="630" height="449" alt="Screenshot 2026-07-23 085701" src="https://github.com/user-attachments/assets/cb3e9336-ad51-47a7-93db-cf6f955f4e56" />
-
-
-
-## XOR of 8 bit number ALP
-```assembly
-ORG 100H
-Mov ax,[1100H]
-MOV bx,[1102H]
-XOR ax,bx
-MOV [1200H],ax
-HLT
+org 100h
+mov ax,1020h
+mov bx,2465h
+add ax,bx  
+mov [1000h],ax
+mov cx,7abch
+mov dx,5600h
+sub ax,dx
+mov [1002h],ax 
+mul bx
+mov [1004h], ax
+div cx
+mov [1006h],ax
+ret
 ```
 
-## Output
-<img width="631" height="448" alt="Screenshot 2026-07-23 085411" src="https://github.com/user-attachments/assets/5edb4e52-f711-4435-9529-efe8226a6d22" />
+
+
+
+
+## Output :
+
+<img width="1070" height="878" alt="image" src="https://github.com/user-attachments/assets/33fedc0b-f835-4e68-a629-af1a7b63c6d2" />
+
+ 
+##  Programs for Logical  operations
+```
+org 100h
+MOV AX,5002h;
+AND BX,1222h;
+MOV [1000H],AX;
+MOV AX,0B36H;
+MOV BX,0A41H;
+OR AX,BX;
+MOV [1002H],AX;
+NOT AX;
+MOV [1004H],AX;
+XOR AX,BX;
+MOV [1006H],AX;
+RET
+```
+
+## Output :
+
+
+<img width="1136" height="817" alt="image" src="https://github.com/user-attachments/assets/8b312365-8659-421a-a6be-06601d8e1b2d" />
 
 
 
 ## Result :
+ 
 
-The execution of ALP on fundamental arithmetic and logical operations is successfully completed.
 
-
+Thus the execution of ALP on fundamental arithmetic and logical operation has been performed successfully.
 
 
 
